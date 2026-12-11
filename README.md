@@ -1,4 +1,14 @@
 
+<div align="center">
+
+![GhostPeer Banner](assets/banner.png)
+
+# GhostPeer
+
+</div>
+
+
+
 # GhostPeer
 
 **Private conversations. Temporary sessions. No chat history.**
